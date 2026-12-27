@@ -199,3 +199,10 @@ testing.ipynb
 # TypeScript incremental build info and local, uncommitted e2e scripts (used by the integrations, e.g. integrations/deepseek-plugin)
 *.tsbuildinfo
 *.local.mjs
+.venv/
+*.pyc
+.env.*
+!.env.example
+data/*.sqlite
+data/*.sqlite-*
+black_archive_test_errors.log*
