@@ -206,3 +206,6 @@ testing.ipynb
 data/*.sqlite
 data/*.sqlite-*
 black_archive_test_errors.log*
+*.encoding_backup
+*.phase3_recovery.bak
+*.pre_connection_fix.bak
